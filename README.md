@@ -85,7 +85,7 @@ Prisma models include `User`, `KanbanBoard`, `KanbanColumn` and `KanbanCard`. Us
    Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Roadmap
-
+    
 - [x] Drag‑and‑drop Kanban board
 - [x] Role‑based access control
 - [x] OAuth with Google/GitHub
